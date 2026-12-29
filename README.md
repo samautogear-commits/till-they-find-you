@@ -2,7 +2,9 @@
 
 A horror game on an alien ship. You cannot win. You can only run.
 
-[![A giant alien in a dark ship hall](https://samautogear-commits.github.io/till-they-find-you/2.jpg)](https://samautogear-commits.github.io/till-they-find-you/)
+**This game is not finished yet.** This is an early version. New versions come here as updates.
+
+[![A person in a space suit with a yellow helmet aims at an alien, red light in the tunnel](https://samautogear-commits.github.io/till-they-find-you/2.jpg)](https://samautogear-commits.github.io/till-they-find-you/)
 
 [See the film, 31 seconds](https://samautogear-commits.github.io/till-they-find-you/)
 
